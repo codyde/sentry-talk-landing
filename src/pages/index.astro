@@ -1,0 +1,174 @@
+---
+import '../styles/global.css';
+---
+
+<html lang="en" class="dark">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Sentry Talk - Error Monitoring & Performance</title>
+	</head>
+	<body class="bg-background text-foreground">
+		<!-- Hero Section -->
+		<div class="relative min-h-screen overflow-hidden bg-background">
+			<!-- Gradient accent elements -->
+			<div class="absolute top-0 right-0 w-96 h-96 bg-primary/15 rounded-full blur-3xl opacity-60"></div>
+			<div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary/10 rounded-full blur-3xl opacity-40"></div>
+			<div class="absolute top-1/2 left-1/4 w-72 h-72 bg-accent/10 rounded-full blur-3xl opacity-30"></div>
+
+			<!-- Main Content -->
+			<div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 py-20 sm:py-32">
+				<main class="flex flex-col items-center text-center">
+					<!-- Badge -->
+					<div class="mb-8">
+						<span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/30 text-sm font-semibold text-primary backdrop-blur-sm">
+							<span class="flex h-2 w-2 rounded-full bg-secondary animate-pulse"></span>
+							Welcome to Sentry Talk
+						</span>
+					</div>
+
+					<!-- Main Heading -->
+					<h1 class="text-6xl sm:text-7xl lg:text-8xl font-black tracking-tight mb-8 max-w-5xl">
+						<span class="block mb-3 text-foreground">Real-time Error</span>
+						<span class="block text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-accent mb-3">Monitoring & Insights</span>
+						<span class="block text-foreground">for Modern Teams</span>
+					</h1>
+
+					<!-- Subheading -->
+					<p class="text-lg sm:text-xl text-muted-foreground max-w-3xl mb-12 leading-relaxed">
+						Catch issues before they impact your users. Get deep insights into application performance, errors, and user behavior with Sentry's powerful monitoring platform.
+					</p>
+
+					<!-- CTA Buttons -->
+					<div class="flex flex-col sm:flex-row gap-4 items-center justify-center mb-16">
+						<a
+							href="#learn-more"
+							class="px-8 py-4 rounded-lg font-semibold text-accent-foreground bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 transition-all duration-300 transform hover:scale-105 shadow-lg shadow-primary/20"
+						>
+							Explore Sentry Talk
+						</a>
+						<a
+							href="#features"
+							class="px-8 py-4 rounded-lg font-semibold text-foreground border-2 border-primary/50 hover:bg-primary/10 hover:border-primary transition-all duration-300"
+						>
+							Discover Features
+						</a>
+					</div>
+
+					<!-- Hero Image Placeholder with gradient border -->
+					<div class="w-full max-w-4xl mb-12">
+						<div class="relative rounded-xl overflow-hidden border-2 border-primary/30 bg-card/40 backdrop-blur-sm p-1">
+							<img
+								src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop"
+								alt="Sentry Talk Dashboard"
+								class="w-full h-auto rounded-lg object-cover"
+							/>
+							<div class="absolute inset-0 rounded-lg bg-gradient-to-t from-background via-transparent to-transparent pointer-events-none"></div>
+						</div>
+					</div>
+
+					<!-- Stats Section -->
+					<div class="grid grid-cols-1 sm:grid-cols-3 gap-8 w-full max-w-3xl mt-16">
+						<div class="text-center p-6 rounded-lg bg-card/50 border border-primary/20 backdrop-blur-sm hover:border-primary/50 transition-all duration-300">
+							<div class="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary mb-2">
+								100ms
+							</div>
+							<p class="text-sm text-muted-foreground font-medium">Response Time</p>
+						</div>
+						<div class="text-center p-6 rounded-lg bg-card/50 border border-primary/20 backdrop-blur-sm hover:border-primary/50 transition-all duration-300">
+							<div class="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-secondary to-accent mb-2">
+								99.9%
+							</div>
+							<p class="text-sm text-muted-foreground font-medium">Uptime SLA</p>
+						</div>
+						<div class="text-center p-6 rounded-lg bg-card/50 border border-primary/20 backdrop-blur-sm hover:border-primary/50 transition-all duration-300">
+							<div class="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-accent to-primary mb-2">
+								24/7
+							</div>
+							<p class="text-sm text-muted-foreground font-medium">Support</p>
+						</div>
+					</div>
+				</main>
+			</div>
+		</div>
+
+		<!-- Feature Highlights Section -->
+		<section id="features" class="py-24 px-6 sm:px-12 bg-card/30 border-t border-primary/20">
+			<div class="max-w-6xl mx-auto">
+				<div class="text-center mb-16">
+					<h2 class="text-4xl sm:text-5xl font-black text-foreground mb-6">
+						Powerful Features
+					</h2>
+					<p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+						Everything you need to monitor, debug, and optimize your applications
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<!-- Feature 1 -->
+					<div class="p-8 rounded-lg bg-background border border-primary/20 hover:border-secondary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10">
+						<div class="w-12 h-12 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center mb-4">
+							<span class="text-xl">⚡</span>
+						</div>
+						<h3 class="text-xl font-bold text-foreground mb-3">Real-time Alerts</h3>
+						<p class="text-muted-foreground">Get instant notifications when errors occur, so you can respond faster than ever before</p>
+					</div>
+
+					<!-- Feature 2 -->
+					<div class="p-8 rounded-lg bg-background border border-primary/20 hover:border-accent/50 transition-all duration-300 hover:shadow-lg hover:shadow-accent/10">
+						<div class="w-12 h-12 rounded-lg bg-gradient-to-br from-secondary to-accent flex items-center justify-center mb-4">
+							<span class="text-xl">📊</span>
+						</div>
+						<h3 class="text-xl font-bold text-foreground mb-3">Performance Metrics</h3>
+						<p class="text-muted-foreground">Track application performance with detailed metrics and identify bottlenecks</p>
+					</div>
+
+					<!-- Feature 3 -->
+					<div class="p-8 rounded-lg bg-background border border-primary/20 hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10">
+						<div class="w-12 h-12 rounded-lg bg-gradient-to-br from-accent to-primary flex items-center justify-center mb-4">
+							<span class="text-xl">🔍</span>
+						</div>
+						<h3 class="text-xl font-bold text-foreground mb-3">Deep Insights</h3>
+						<p class="text-muted-foreground">Understand user behavior and application health with comprehensive analytics</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA Section -->
+		<section id="learn-more" class="py-24 px-6 sm:px-12 bg-background">
+			<div class="max-w-4xl mx-auto text-center">
+				<h2 class="text-5xl font-black text-foreground mb-8">
+					Ready to Talk Sentry?
+				</h2>
+				<p class="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto">
+					Join thousands of teams already monitoring their applications with Sentry.
+				</p>
+				<a
+					href="#"
+					class="inline-flex px-10 py-4 rounded-lg font-semibold text-accent-foreground bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 transition-all duration-300 transform hover:scale-105 shadow-lg shadow-primary/20"
+				>
+					Get Started Free
+				</a>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="border-t border-primary/20 bg-card/50 backdrop-blur py-12 px-6 sm:px-12">
+			<div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-8">
+				<div>
+					<p class="text-sm text-muted-foreground">
+						© 2025 Sentry Talk. All rights reserved.
+					</p>
+				</div>
+				<div class="flex gap-8 text-sm">
+					<a href="#" class="text-muted-foreground hover:text-foreground transition-colors">Documentation</a>
+					<a href="#" class="text-muted-foreground hover:text-foreground transition-colors">Pricing</a>
+					<a href="#" class="text-muted-foreground hover:text-foreground transition-colors">Community</a>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>

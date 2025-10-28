@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+  /* Sentry Talk Brand Colors */
+  --background: rgb(11 11 16); /* Dark navy #0B0B10 */
+  --foreground: rgb(255 255 255);
+  --card: rgb(25 22 36); /* Deep purple-navy #191624 */
+  --card-foreground: rgb(255 255 255);
+  --popover: rgb(25 22 36);
+  --popover-foreground: rgb(255 255 255);
+  --primary: rgb(157 88 191); /* Vibrant purple #9D58BF */
+  --primary-foreground: rgb(255 255 255);
+  --secondary: rgb(255 112 140); /* Vibrant pink #FF708C */
+  --secondary-foreground: rgb(255 255 255);
+  --muted: rgb(240 236 243); /* Light neutral #F0ECF3 */
+  --muted-foreground: rgb(157 88 191); /* Primary purple text */
+  --accent: rgb(255 152 56); /* Orange accent #FF9838 */
+  --accent-foreground: rgb(43 34 51); /* Dark text on accent */
+  --destructive: rgb(255 112 140); /* Pink error #FF708C */
+  --border: rgb(43 34 51); /* Dark neutral #2B2233 */
+  --input: rgb(43 34 51);
+  --ring: rgb(157 88 191); /* Primary purple */
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
